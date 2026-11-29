@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#06070a" />
+    <title data-i18n="privacy.title">Privacy Policy — Kairo Client</title>
+    <meta name="description" data-i18n-attr="content:privacy.desc" content="What data Kairo Client processes and why." />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="i18n.js"></script>
+  </head>
+  <body>
+    <header class="nav is-scrolled">
+      <div class="wrap nav-inner">
+        <a class="brand" href="index.html" data-i18n-attr="aria-label:nav.home" aria-label="Kairo Client — home">
+          <img src="assets/kairo-logo.png" alt="" width="72" height="48" class="brand-mark" />
+          <span class="brand-name">Kairo<span>Client</span></span>
+        </a>
+        <div class="nav-actions">
+          <div class="lang" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Language">
+            <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-set-lang="pl" aria-pressed="false">PL</button>
+          </div>
+          <a class="btn btn-primary btn-sm" href="index.html#download" data-i18n="legal.download">Download</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="wrap">
+        <h1 data-i18n="privacy.h1">Privacy Policy</h1>
+        <p class="page-sub" data-i18n="privacy.updated">Last updated: 29 November 2026</p>
+
+        <div class="prose">
+          <p data-i18n="privacy.lead">
+            Kairo Client is a free, independent Minecraft client. This page explains what
+            data is processed when you use the website and the client itself.
+          </p>
+
+          <h2 data-i18n="privacy.website.h">Website</h2>
+          <p data-i18n="privacy.website.p">
+            The site is static and contains no forms, user accounts or analytics. We do not
+            store cookies and we do not collect IP addresses for marketing purposes. Files
+            are downloaded directly from GitHub Releases, so GitHub's privacy policy applies
+            to that.
+          </p>
+
+          <h2 data-i18n="privacy.ms.h">Microsoft account</h2>
+          <p data-i18n="privacy.ms.p">
+            Signing in to Minecraft happens through the official Microsoft sign-in flow.
+            Kairo Client only receives the access token needed to start the game — it never
+            sees or stores your password. The token is saved locally on your computer and can
+            be removed by signing out in the launcher.
+          </p>
+
+          <h2 data-i18n="privacy.device.h">Data on your device</h2>
+          <p data-i18n="privacy.device.p">The client stores locally only the data it needs to work:</p>
+          <ul>
+            <li data-i18n="privacy.device.li1">client settings, profiles and HUD layouts,</li>
+            <li data-i18n="privacy.device.li2">the list of installed versions and modules,</li>
+            <li data-i18n="privacy.device.li3">technical logs, useful when reporting bugs.</li>
+          </ul>
+          <p data-i18n="privacy.device.after">
+            This data is not sent to any server. You can delete it at any time by clearing
+            the client's configuration folder.
+          </p>
+
+          <h2 data-i18n="privacy.bugs.h">Reporting bugs</h2>
+          <p data-i18n="privacy.bugs.p">
+            If you report a bug yourself in the GitHub Issues tab, you voluntarily publish
+            the content of that report and, optionally, part of your logs. The scope of that
+            data is entirely up to you.
+          </p>
+
+          <h2 data-i18n="privacy.contact.h">Contact</h2>
+          <p data-i18n-html="privacy.contact.p">
+            Questions about privacy and the data we process:
+            <a href="mailto:kontakt@kairoclient.com">kontakt@kairoclient.com</a>, or open an
+            issue on
+            <a href="https://github.com/kairoclient/kairo-client/issues" target="_blank" rel="noreferrer">GitHub</a>.
+            The terms of use are described in our
+            <a href="terms.html">terms</a>.
+          </p>
+
+          <h2 data-i18n="privacy.changes.h">Changes</h2>
+          <p data-i18n="privacy.changes.p">
+            If the scope of processed data changes, we will update this page and the date at
+            the top of the document.
+          </p>
+
+          <p data-i18n="privacy.note">
+            Kairo Client is not affiliated with Mojang Studios or Microsoft. Minecraft is a
+            trademark of Mojang AB.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-base">
+        <p>© <span id="year">2026</span> Kairo Client.</p>
+        <p>
+          <a href="index.html" data-i18n="legal.home">Home</a> ·
+          <a href="terms.html" data-i18n="legal.terms">Terms</a>
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
